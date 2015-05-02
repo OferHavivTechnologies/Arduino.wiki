@@ -1,2 +1,4 @@
 # Welcome to the Arduino wiki!
 
+## Libraries for Arduino 
+* Digital 7-Segment (seven segment) 4bit Display
