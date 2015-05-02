@@ -2,6 +2,6 @@
 
 ## Libraries for Arduino 
 
-[[https://github.com/oferhaviv/Arduino/blob/master/sevenSegmentLEDs/images/7seg_4bit_simple.jpg|thumb|left|100px]]
+[[https://github.com/oferhaviv/Arduino/blob/master/sevenSegmentLEDs/images/7seg_4bit_simple.jpg|thumb|left|10px]]
 
 * [Digital 7-Segment (seven segment) 4bit Display](Digital 7-Segment (seven segment) 4bit Display)
