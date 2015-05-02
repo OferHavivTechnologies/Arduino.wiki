@@ -10,10 +10,10 @@ it is recommend to follow this wiring to make the sample working...
 
 ## wiring :1234: 
 arduino pin vs. 7 segment pin 
-* 2 -> 12 
-* 3 -> 9
-* 4 -> 8
-* 5 -> 6
+* 2 -> 12 (resistor 1K)
+* 3 -> 9 (resistor 1K)
+* 4 -> 8 (resistor 1K)
+* 5 -> 6 (resistor 1K)
 * 6 -> 11
 * 7 -> 7
 * 8 -> 4
