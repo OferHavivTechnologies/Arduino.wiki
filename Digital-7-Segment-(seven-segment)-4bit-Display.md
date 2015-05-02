@@ -2,7 +2,7 @@
 
 ![7seg4bit image](https://github.com/oferhaviv/Arduino/blob/master/sevenSegmentLEDs/images/7seg_4bit.jpg)
 
-### three simple question:
+### three simple questions:
 
 + **Why you need this library?**
 
