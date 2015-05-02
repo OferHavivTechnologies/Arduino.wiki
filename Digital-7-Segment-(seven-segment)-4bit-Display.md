@@ -12,7 +12,7 @@ If you have 4bit 7 segment and want to use it directly without any advance parts
 
 The library is extremely simple - one major method `sendNumber(int number)` which shows the number on the stack.
 
-[See the entire functions list](7segment 4bit functions)
+[See FULL functions list](7segment 4bit functions)
 
 + **What do you need to use it?**
 
