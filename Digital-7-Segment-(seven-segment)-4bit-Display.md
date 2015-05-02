@@ -1,5 +1,7 @@
 # Overview
 
+![7seg4bit image](https://github.com/oferhaviv/Arduino/blob/master/sevenSegmentLEDs/images/7seg_4bit.jpg)
+
 ### three simple question:
 
 + **Why you need this library?**
